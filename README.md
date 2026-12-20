@@ -24,9 +24,9 @@ its back.
 python3 main.py
 ```
 
-This writes the image to `/output/entry.png` (1024x1024 PNG, under
-1 MiB), using only the Python standard library. The image is embedded
-in `main.py` as base64, so the program is fully self-contained.
+This validates the bundled `entry.png` (PNG magic, 1024x1024, under
+1 MiB) and copies it to `/output/entry.png`, using only the Python
+standard library.
 
 ## License
 
